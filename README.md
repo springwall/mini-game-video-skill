@@ -1,3 +1,5 @@
+![mini-game-video-skill — 小游戏宣传视频制作](docs/images/social-preview.png)
+
 # mini-game-video-skill
 
 为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。
