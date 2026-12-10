@@ -1,6 +1,6 @@
 # mini-game-video-skill
 
-为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse。
+为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。
 
 ## 做什么
 
@@ -28,6 +28,12 @@ cp -r mini-game-video ~/.codex/skills/
 
 # Muse
 cp -r mini-game-video ~/workspace/custom-skills/
+
+# Google Antigravity（当前项目）
+cp -r mini-game-video <项目根目录>/.agents/skills/
+
+# Google Antigravity（全局）
+cp -r mini-game-video ~/.gemini/config/skills/
 ```
 
 ## 使用

@@ -7,9 +7,10 @@ description: "为小游戏制作实机宣传视频，从真实游玩录制、快
 
 ## 适用工具
 
-- 原生支持 Claude Code 和 Codex，不需要 MCP，不需要额外服务。
+- 原生支持 Claude Code、Codex 和 Google Antigravity，不需要 MCP，不需要额外服务。
 - Claude Code：把 `mini-game-video` 文件夹复制到 `~/.claude/skills/`，或项目内的 `.claude/skills/`。
 - Codex：把同一个文件夹复制到 `~/.codex/skills/`，或项目内的 `.codex/skills/`。也可以用 `$mini-game-video` 显式调用。
+- Google Antigravity：把同一个文件夹复制到项目内的 `.agents/skills/`，或全局 `~/.gemini/config/skills/`。装好后直接说需求，或用 `/mini-game-video` 显式调用。
 - Muse：同名文件夹可用，`skill.yaml` 是为 Muse 保留的元数据，Claude Code / Codex 不依赖它。
 - 触发只靠上面 `description` 这一句：写什么、什么时候用，不要再加别的触发词。`description` 越短越准，装多了 Skill 也不互相抢触发。
 
